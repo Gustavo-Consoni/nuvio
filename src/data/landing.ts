@@ -36,15 +36,12 @@ export const precos = {
   linktree: 250,
   plaquinha: 150,
   cartao: 150,
-  sitePagina: 599.9,
-  siteVarias: 999.9,
+  sitePagina: 1000,
+  siteVarias: 1500,
 };
 
-/** 1500 → "1.500"; 599.9 → "599,90" (centavos só quando houver). */
-export const reais = (valor: number) => {
-  const casas = Number.isInteger(valor) ? 0 : 2;
-  return valor.toLocaleString("pt-BR", { minimumFractionDigits: casas, maximumFractionDigits: casas });
-};
+/** 1500 → "1.500" */
+export const reais = (valor: number) => valor.toLocaleString("pt-BR");
 
 /* ------------------------------------------------------------------
    Conteúdo
