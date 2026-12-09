@@ -35,9 +35,9 @@ export const site = {
   contact: {
     email: "nuviostudio721@gmail.com",
     /** Só dígitos, com DDI: é o que o wa.me espera. */
-    whatsapp: "5513991131555",
+    whatsapp: "5513992056734",
     /** Como o número aparece escrito na página. */
-    phoneDisplay: "(13) 99113-1555",
+    phoneDisplay: "(13) 99205-6734",
     /** Mensagem que já vem digitada ao abrir o WhatsApp pelo botão flutuante. */
     whatsappMessage: "Olá! Vim pelo site da Nuvio e quero saber mais.",
   },

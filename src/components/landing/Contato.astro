@@ -19,7 +19,7 @@ const MAX_MENSAGEM = 500;
           <span class="eyebrow">Último passo</span>
           <h2 class="mt-4 h-section">Vamos colocar seu negócio no celular do cliente?</h2>
           <p class="mt-4 text-slate-400 text-lg">
-            Preencha o formulário e devolvemos uma proposta com os itens certos para o seu negócio em até 24h úteis. Sem compromisso, sem letra miúda.
+            Preencha o formulário e devolvemos uma proposta com os itens certos para o seu negócio em até 24h úteis. Sem compromisso, sem letra miúda
           </p>
 
           <ul class="space-y-4 mt-8">
@@ -55,7 +55,7 @@ const MAX_MENSAGEM = 500;
             </span>
             <h3 class="mt-8 font-display font-bold text-white text-2xl">Recebemos seu pedido!</h3>
             <p class="mt-4 max-w-sm text-slate-400">
-              Obrigado, <span data-primeiro-nome class="font-semibold text-white"></span>. Vamos analisar tudo e responder em até 24h úteis pelo WhatsApp ou e-mail informado.
+              Obrigado, <span data-primeiro-nome class="font-semibold text-white"></span>. Vamos analisar tudo e responder em até 24h úteis pelo WhatsApp ou e-mail informado
             </p>
             <button type="button" data-reiniciar class="mt-8 cursor-pointer btn-ghost">Enviar outra solicitação</button>
           </div>
@@ -99,7 +99,7 @@ const MAX_MENSAGEM = 500;
 
             <label class="flex items-start gap-4 text-slate-400 text-sm">
               <input type="checkbox" name="terms" class="bg-ink-900 mt-0.5 border-white/20 rounded focus:ring-brand-500 w-4 h-4 text-brand-600" />
-              <span>Autorizo o contato por e-mail e WhatsApp sobre esta solicitação.</span>
+              <span>Autorizo o contato por e-mail e WhatsApp sobre esta solicitação</span>
             </label>
             <p data-erro="terms" hidden class="-mt-4 text-rose-400 text-xs"></p>
 
@@ -111,7 +111,7 @@ const MAX_MENSAGEM = 500;
               <span data-rotulo>Quero minha proposta</span>
             </button>
 
-            <p class="text-slate-500 text-xs text-center">Seus dados ficam com a gente. Sem spam, prometido.</p>
+            <p class="text-slate-500 text-xs text-center">Seus dados ficam com a gente. Sem spam, prometido</p>
           </form>
         </div>
       </div>
@@ -136,11 +136,11 @@ const MAX_MENSAGEM = 500;
   const validar = (d: FormData) => {
     const texto = (k: string) => String(d.get(k) ?? "");
     const erros: Partial<Record<Campo, string>> = {};
-    if (texto("name").trim().length < 3) erros.name = "Informe seu nome completo.";
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(texto("email"))) erros.email = "Informe um e-mail válido.";
-    if (texto("phone").replace(/\D/g, "").length < 10) erros.phone = "Informe um telefone com DDD.";
-    if (texto("message").trim().length < 10) erros.message = "Escreva ao menos uma frase sobre o projeto.";
-    if (!d.get("terms")) erros.terms = "É preciso autorizar o contato para continuar.";
+    if (texto("name").trim().length < 3) erros.name = "Informe seu nome completo";
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(texto("email"))) erros.email = "Informe um e-mail válido";
+    if (texto("phone").replace(/\D/g, "").length < 10) erros.phone = "Informe um telefone com DDD";
+    if (texto("message").trim().length < 10) erros.message = "Escreva ao menos uma frase sobre o projeto";
+    if (!d.get("terms")) erros.terms = "É preciso autorizar o contato para continuar";
     return erros;
   };
 
